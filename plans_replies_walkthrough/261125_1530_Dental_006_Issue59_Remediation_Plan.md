@@ -38,3 +38,8 @@
 - `python -c "import src.report.generator; import src.ui.step5_report"` 임포트 에러 없음 확인.
 - `pytest tests -v` (특히 `tests/test_scope_and_pubtator.py` 및 환경변수 폴백 단위 테스트) 전수 통과.
 - 원격 GitHub Actions CI 통과 확인.
+---
+
+# [ 261202 1008 안현찬 ] ([CLOSED] 작업 완료 확인 및 종결 승인)
+
+- 본 계획서의 모든 구현·테스트·원격 CI 검증 및 관련 GitHub 이슈 종결을 확인하고 문서를 `[CLOSED]` 처리함.
